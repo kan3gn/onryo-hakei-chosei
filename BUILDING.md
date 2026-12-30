@@ -57,5 +57,5 @@ python -m venv --system-site-packages .venv-release
 - ダウンロードのボタンは `releases/latest/download/onryo-hakei-chosei-macos-arm64.zip` につないでいます。
   Release には、版の入った zip と一緒に、版の入らない名前の zip（`build_release.sh` が作る同じ中身のもの）も添付してください
 - ページ自体には zip やソースを置かず、ソースの提供は Release に任せています
-- リリースのたびに、ページの版の表記（`site/index.html` の「バージョン」）と zip の大きさを書き換えてください
+- リリースのたびに、ページの版の表記（`site/index.html` の「バージョン」）と zip の大きさを書き換え、「更新履歴」に新しい版を一番上に足してください（「最新」の印も移します。日付は Release を公開した日）
 - 画面写真（`site/images/screenshot.png`）は合成した音声で撮ったものです。実際の録音やファイル名を写さないでください
