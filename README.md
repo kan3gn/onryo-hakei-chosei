@@ -30,7 +30,7 @@ M4A と MP3 で書き出すと再圧縮されます。音質を保つなら WAV 
 
 ## インストール
 
-1. [ダウンロードページ](https://frogama55.github.io/onryo-hakei-chosei/)（または [Releases](https://github.com/frogama55/onryo-hakei-chosei/releases)）から最新の zip をダウンロードして開きます
+1. [ダウンロードページ](https://kan3gn.github.io/onryo-hakei-chosei/)（または [Releases](https://github.com/kan3gn/onryo-hakei-chosei/releases)）から最新の zip をダウンロードして開きます
 2. `音量波形調整.app` を「アプリケーション」フォルダへ移します
 3. アプリをダブルクリックします
 
@@ -83,6 +83,6 @@ Copyright (C) 2026 かねごん
 This software uses libraries from the FFmpeg project under the LGPLv2.1.
 配布版には FFmpeg、Qt、PyQt6、libsndfile など第三者のソフトウェアが含まれます。
 一覧とライセンスは [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)、それらのソースコードは
-[Releases](https://github.com/frogama55/onryo-hakei-chosei/releases) の各版のページにあります。
+[Releases](https://github.com/kan3gn/onryo-hakei-chosei/releases) の各版のページにあります。
 
 ソースコードから動かす方法と、配布版の作り方は [BUILDING.md](BUILDING.md) を参照してください。

@@ -35,7 +35,7 @@
 
 ## LGPL と GPL の部品のソースコード
 
-次の部品は、配布版と同じ [GitHub Releases](https://github.com/frogama55/onryo-hakei-chosei/releases) の
+次の部品は、配布版と同じ [GitHub Releases](https://github.com/kan3gn/onryo-hakei-chosei/releases) の
 ページに、配布版で使ったものと同じ版のソースコードを置いています。
 
 | 部品 | 添付するファイル | 変更 |

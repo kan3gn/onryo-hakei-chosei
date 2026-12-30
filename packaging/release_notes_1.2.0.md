@@ -15,7 +15,7 @@ macOS 15.5 以降、Apple シリコンの Mac（M1 以降）
 Apple の署名がないため、初回は警告が出て開けません。警告を閉じて「システム設定」→「プライバシーとセキュリティ」を開き、
 下の方にある「このまま開く」を押してください。
 
-使い方は [README](https://github.com/frogama55/onryo-hakei-chosei#readme) を参照してください。
+使い方は [README](https://github.com/kan3gn/onryo-hakei-chosei#readme) を参照してください。
 
 ## 添付ファイル
 
@@ -50,5 +50,5 @@ GNU General Public License v3.0。**無保証です。** 大事なファイル�
 This software uses libraries from the FFmpeg project under the LGPLv2.1.
 FFmpeg と LAME は LGPL の範囲でビルドし、動的リンクで同梱しています（`--enable-gpl` / `--enable-nonfree` は使っていません）。
 第三者のソフトウェアの一覧は
-[THIRD_PARTY_NOTICES.md](https://github.com/frogama55/onryo-hakei-chosei/blob/v1.2.0/THIRD_PARTY_NOTICES.md)、
+[THIRD_PARTY_NOTICES.md](https://github.com/kan3gn/onryo-hakei-chosei/blob/v1.2.0/THIRD_PARTY_NOTICES.md)、
 ライセンスの全文はアプリのメニュー「音量波形調整について」→「ライセンスを表示」にあります。

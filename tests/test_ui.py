@@ -94,7 +94,7 @@ class WindowTest(unittest.TestCase):
         self.assertIn('General Public License', text)
         self.assertIn(APP_NAME, text)
         self.assertIn('かねごん', text)
-        self.assertIn('https://github.com/frogama55/onryo-hakei-chosei', text)
+        self.assertIn('https://github.com/kan3gn/onryo-hakei-chosei', text)
         self.assertIn('無保証', text)
         self.assertIn('再配布', text)
         self.assertIn('ライセンスを表示', text)
